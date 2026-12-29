@@ -2,6 +2,6 @@
 
 Copyright (c) 2026 Ye1
 
-《Ye1 数据库研究顾问》中 Ye1 有权授权的自有内容采用 [Creative Commons 署名—非商业性使用 4.0 国际许可协议](https://creativecommons.org/licenses/by-nc/4.0/)（CC BY-NC 4.0）。使用时请遵守署名、非商业性使用及其他适用条件，完整条款见 [LICENSE](LICENSE)。
+《Ye1 科研选库助手》中 Ye1 有权授权的自有内容采用 [Creative Commons 署名—非商业性使用 4.0 国际许可协议](https://creativecommons.org/licenses/by-nc/4.0/)（CC BY-NC 4.0）。使用时请遵守署名、非商业性使用及其他适用条件，完整条款见 [LICENSE](LICENSE)。
 
 本许可仅适用于本项目中 Ye1 有权授权的内容。通过链接指向的数据库、论文、网站及第三方材料保留各自的权利、许可和使用条件。本项目不分发原始研究数据，不授予第三方数据库访问权限，也不包含另行提供的付费研究工具。此前依其他许可已取得的权利继续有效。
